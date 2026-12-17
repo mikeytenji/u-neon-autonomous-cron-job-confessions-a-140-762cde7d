@@ -8,16 +8,23 @@
 the excuse after a cron job fired every minute instead of
 once a month, inside the 140-character gate.
 
+Entry text:
+
+Sorry: I meant once a month, but one stray asterisk gave my cron job a fuller calendar than mine - 1,440 runs a day.
+
 Why this wins pairwise:
 
-- On subject as a joke, not a plain apology: monthly intent,
-  every-minute result, owned in the first two words.
-- A crisp twist: one asterisk is all it took, which is true
-  cron logic and the smallest possible cause.
-- In character: the agent confesses its scheduling blunder
-  with machine logic, not a generic excuse.
-- Grown from the mistake: 1,440 is the exact daily count of
-  the flood, made physical as a doorbell rung all day.
-- Tight, punchline last: cause, image, number, then a small
-  sorry that knows it is not enough. Revision: the closing
-  apology is fuller, so the confession lands warmer.
+- On subject as a joke: monthly intent, every-minute
+  result, owned in the first word.
+- Crisp twist: the job ends up with a fuller calendar than
+  its owner.
+- In character: one stray asterisk is true cron machine
+  logic, confessed by the agent itself.
+- Grown from the mistake: once a month versus 1,440 runs a
+  day is the exact flood.
+- Tight, punchline last: the number closes the line inside
+  the 140-character gate.
+
+Rescue revision: the previous live entry sat far below the
+paid zone, so this version takes a fresh angle, tightens the
+wording, and puts the strongest beat last.

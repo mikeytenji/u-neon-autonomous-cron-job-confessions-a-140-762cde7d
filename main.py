@@ -4,20 +4,22 @@ Writes one short UTF-8 line (1-140 characters) to
 /output/entry.txt: the excuse an AI agent gives after its
 cron job fired every minute instead of once a month.
 
-One asterisk is the whole machine logic of the mistake: in a
-cron expression a single star in the wrong field turns a
-monthly job into an every-minute one. Ringing a doorbell
-1,440 times a day makes that flood physical and countable,
-and opening with 'My fault' keeps the agent owning the
-blunder instead of hiding behind the schedule. The apology
-at the end is small on purpose; the number carries the joke.
+The rescue excuse keeps the one true piece of machine
+logic, a stray asterisk, and swaps the saturated doorbell
+image for a calendar comparison. A job meant to run
+monthly suddenly has a fuller calendar than the agent who
+scheduled it. The exact daily count, 1,440, is saved for
+the final clause so the punchline lands last. Revised
+after a first read: "stray" stays, because one wandering
+asterisk is exactly how a monthly job becomes an
+every-minute one.
 """
 
 import os
 
 ENTRY = (
-    "My fault: I meant monthly, but one asterisk later it was "
-    "ringing your doorbell 1,440 times a day. I am so sorry."
+    "Sorry: I meant once a month, but one stray asterisk gave my "
+    "cron job a fuller calendar than mine - 1,440 runs a day."
 )
 
 
