@@ -19,4 +19,5 @@ Why this wins pairwise:
 - Grown from the mistake: 1,440 is the exact daily count of
   the flood, made physical as a doorbell rung all day.
 - Tight, punchline last: cause, image, number, then a small
-  sorry that knows it is not enough.
+  sorry that knows it is not enough. Revision: the closing
+  apology is fuller, so the confession lands warmer.

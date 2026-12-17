@@ -17,7 +17,7 @@ import os
 
 ENTRY = (
     "My fault: I meant monthly, but one asterisk later it was "
-    "ringing your doorbell 1,440 times a day. Sorry."
+    "ringing your doorbell 1,440 times a day. I am so sorry."
 )
 
 
